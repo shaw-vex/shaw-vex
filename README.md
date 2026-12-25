@@ -70,9 +70,6 @@ rokith@shaw-vex:~$ _
 <a href="https://github.com/shaw-vex/reddogs-streamer">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=shaw-vex&repo=reddogs-streamer&theme=radical&hide_border=true" alt="reddogs-streamer" />
 </a>
-<a href="https://github.com/shaw-vex/artivelle-sketch">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shaw-vex&repo=artivelle-sketch&theme=radical&hide_border=true" alt="artivelle-sketch" />
-</a>
 
 </div>
 
@@ -94,7 +91,7 @@ A Discord streaming tool that plays uploaded videos and YouTube links in voice c
 ### 🌐 artivelle-sketch
 A clean portfolio-style website that I designed and built for a friend.
 
-`HTML` &nbsp;|&nbsp; [GitHub](https://github.com/shaw-vex/artivelle-sketch) &nbsp;|&nbsp; [Live Site](https://artivelle-sketch.vercel.app/)
+`HTML` &nbsp;|&nbsp; [Live Site](https://artivelle-sketch.vercel.app/)
 
 ## 📊 Stats Dashboard
 
