@@ -1,9 +1,7 @@
-<!-- ===================== HERO BANNER ===================== -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff3cac,50:784ba0,100:2b86c5&height=240&section=header&text=ROKITH&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Full%20Stack%20Developer%20%E2%80%A2%20Discord%20Bot%20Developer&descAlignY=65&descSize=20" alt="Rokith banner" />
 
-<!-- Animated typing text: edit the lines= part to change what is typed -->
 <a href="https://github.com/shaw-vex">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=FF3CAC&center=true&vCenter=true&width=700&height=50&lines=%3E+whoami+%E2%86%92+Rokith;%3E+role+%E2%86%92+Full+Stack+Developer;%3E+also+%E2%86%92+Discord+Bot+Developer;%3E+fuel+%E2%86%92+caffeine+%2B+curiosity+%E2%98%95" alt="Typing SVG" />
 </a>
@@ -16,12 +14,9 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%" />
-
 ## ⚡ Boot Sequence
 
-<!-- Terminal-style intro. Edit the text inside the code block -->
-```bash
+<pre>
 rokith@shaw-vex:~$ cat about.txt
 
 Name      : Rokith
@@ -33,15 +28,11 @@ Seeking   : Internships | Freelance work | Full stack developer role
 Fun fact  : I turn caffeine and curiosity into code, usually at odd hours.
 
 rokith@shaw-vex:~$ _
-```
+</pre>
 
 > 👋 Hi, I'm **Rokith**, a first-year B.Tech student in AI & Data Science who loves turning ideas into working products, from feature-rich Discord bots to full stack web apps. I'm always building, learning, and looking for ways to make my code faster and cleaner.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%" />
-
 ## 🧪 Tech Arsenal
-
-<!-- Add or remove badges at https://shields.io or https://simpleicons.org -->
 
 <div align="center">
 
@@ -51,6 +42,7 @@ rokith@shaw-vex:~$ _
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 **⚙️ Bot Frameworks**
 
@@ -65,19 +57,21 @@ rokith@shaw-vex:~$ _
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%" />
-
 ## 🚀 Featured Projects
-
-<!-- Repo cards update automatically. Add more by copying a block -->
 
 <div align="center">
 
 <a href="https://github.com/shaw-vex/ASLORD">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=shaw-vex&repo=ASLORD&theme=radical&hide_border=true" alt="Aslord" />
 </a>
+<a href="https://github.com/shaw-vex/reddogs">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shaw-vex&repo=reddogs&theme=radical&hide_border=true" alt="reddogs" />
+</a>
 <a href="https://github.com/shaw-vex/reddogs-streamer">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=shaw-vex&repo=reddogs-streamer&theme=radical&hide_border=true" alt="reddogs-streamer" />
+</a>
+<a href="https://github.com/shaw-vex/artivelle-sketch">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shaw-vex&repo=artivelle-sketch&theme=radical&hide_border=true" alt="artivelle-sketch" />
 </a>
 
 </div>
@@ -87,16 +81,23 @@ A feature-rich Discord bot with 500+ commands, including moderation, leveling, r
 
 `Python` &nbsp;|&nbsp; [GitHub](https://github.com/shaw-vex/ASLORD) &nbsp;|&nbsp; [Website](https://aslord.vercel.app/)
 
+### 🐕 reddogs
+A Discord alternative, built on an open-source Rust project that I heavily customized and reworked.
+
+`Rust` &nbsp;|&nbsp; [GitHub](https://github.com/shaw-vex/reddogs)
+
 ### 🎥 reddogs-streamer
 A Discord streaming tool that plays uploaded videos and YouTube links in voice channels, with a built-in audio player.
 
 `TypeScript` &nbsp;|&nbsp; [GitHub](https://github.com/shaw-vex/reddogs-streamer)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%" />
+### 🌐 artivelle-sketch
+A clean portfolio-style website that I designed and built for a friend.
+
+`HTML` &nbsp;|&nbsp; [GitHub](https://github.com/shaw-vex/artivelle-sketch) &nbsp;|&nbsp; [Live Site](https://artivelle-sketch.vercel.app/)
 
 ## 📊 Stats Dashboard
 
-<!-- Cards update automatically from your GitHub username: shaw-vex -->
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=shaw-vex&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
@@ -112,8 +113,6 @@ A Discord streaming tool that plays uploaded videos and YouTube links in voice c
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%" />
-
 ## 🤝 Open to Collaborate On
 
 <div align="center">
@@ -124,11 +123,8 @@ A Discord streaming tool that plays uploaded videos and YouTube links in voice c
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=3&section=header" width="100%" />
-
 ## 📫 Connect With Me
 
-<!-- Update links here. Instagram and Discord can be added below -->
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-irokith07@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:irokith07@gmail.com)
